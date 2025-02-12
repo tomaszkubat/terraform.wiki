@@ -9,7 +9,21 @@
       <ul>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#usage">Usage</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#attributes">Attributes</a></li>
-        <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#changelog">Changelog</a></li>
+        <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#changelog">Changelog</a>
+          <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription"><b>gcp/ps-write-subscription</b></a></summary>
+      <ul>
+        <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#usage">Usage</a></li>
+        <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#attributes">Attributes</a></li>
+        <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#changelog">Changelog</a></li>
       </ul>
     </details>
   </li>
