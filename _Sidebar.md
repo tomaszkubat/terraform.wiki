@@ -11,6 +11,7 @@
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#attributes">Attributes</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#changelog">Changelog</a>
           <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v110-2025-02-12">v1.1.0 (2025-02-12)</a></li>
             <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v101-2025-02-12">v1.0.1 (2025-02-12)</a></li>
             <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
           </ul>
