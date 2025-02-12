@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_ps_write_subscription" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=null"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/ps-write-subscription/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -34,7 +34,10 @@ No resources.
 
 ## Inputs
 
-No inputs.
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_project_id"></a> [project\_id](#input\_project\_id) | <REQUIRED> gc project id | `string` | n/a | yes |
+| <a name="input_test_var"></a> [test\_var](#input\_test\_var) | <TEST> | `string` | n/a | yes |
 
 ## Outputs
 
@@ -44,3 +47,6 @@ No outputs.
 
 # Changelog
 
+## `v1.0.0` (2025-02-12)
+
+- [PR #9](https://github.com/tomaszkubat/terraform/pull/9) - fix

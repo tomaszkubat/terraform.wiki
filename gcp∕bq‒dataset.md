@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.0.0"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -42,7 +42,6 @@ No modules.
 |------|-------------|------|---------|:--------:|
 | <a name="input_configuration_path"></a> [configuration\_path](#input\_configuration\_path) | <REQUIRED> path to dataset configuration files | `string` | n/a | yes |
 | <a name="input_project_id"></a> [project\_id](#input\_project\_id) | <REQUIRED> gc project id | `string` | n/a | yes |
-| <a name="input_test_var"></a> [test\_var](#input\_test\_var) | <TEST> | `string` | n/a | yes |
 | <a name="input_bq_region"></a> [bq\_region](#input\_bq\_region) | <REQUIRED> BQ region; may be a multiregion | `string` | `"EU"` | no |
 | <a name="input_dataset_prefix"></a> [dataset\_prefix](#input\_dataset\_prefix) | <OPTIONAL> dataste prexif | `string` | `""` | no |
 
@@ -55,6 +54,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-02-12)
+
+- [PR #9](https://github.com/tomaszkubat/terraform/pull/9) - fix
 
 ## `v1.0.0` (2025-02-12)
 

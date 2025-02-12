@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "null_test" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=null"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=null/test/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -51,3 +51,6 @@ No modules.
 
 # Changelog
 
+## `v1.0.0` (2025-02-12)
+
+- [PR #9](https://github.com/tomaszkubat/terraform/pull/9) - fix

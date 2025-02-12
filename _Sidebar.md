@@ -11,6 +11,7 @@
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#attributes">Attributes</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#changelog">Changelog</a>
           <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v101-2025-02-12">v1.0.1 (2025-02-12)</a></li>
             <li><a href="/tomaszkubat/terraform/wiki/gcp∕bq‒dataset#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
           </ul>
         </li>
@@ -23,7 +24,11 @@
       <ul>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#usage">Usage</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#attributes">Attributes</a></li>
-        <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#changelog">Changelog</a></li>
+        <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#changelog">Changelog</a>
+          <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
+          </ul>
+        </li>
       </ul>
     </details>
   </li>
@@ -33,7 +38,11 @@
       <ul>
         <li><a href="/tomaszkubat/terraform/wiki/null∕test#usage">Usage</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/null∕test#attributes">Attributes</a></li>
-        <li><a href="/tomaszkubat/terraform/wiki/null∕test#changelog">Changelog</a></li>
+        <li><a href="/tomaszkubat/terraform/wiki/null∕test#changelog">Changelog</a>
+          <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/null∕test#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
+          </ul>
+        </li>
       </ul>
     </details>
   </li>

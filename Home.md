@@ -7,9 +7,9 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [gcp/bq-dataset](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset) | v1.0.0 |
-| [gcp/ps-write-subscription](/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription) | null |
-| [null/test](/tomaszkubat/terraform/wiki/null∕test) | null |
+| [gcp/bq-dataset](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset) | v1.0.1 |
+| [gcp/ps-write-subscription](/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription) | v1.0.0 |
+| [null/test](/tomaszkubat/terraform/wiki/null∕test) | v1.0.0 |
 
 ## How to Use
 
