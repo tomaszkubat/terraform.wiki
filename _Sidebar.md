@@ -28,6 +28,7 @@
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#attributes">Attributes</a></li>
         <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#changelog">Changelog</a>
           <ul>
+            <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#v101-2025-05-22">v1.0.1 (2025-05-22)</a></li>
             <li><a href="/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription#v100-2025-02-12">v1.0.0 (2025-02-12)</a></li>
           </ul>
         </li>
