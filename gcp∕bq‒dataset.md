@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.1.1"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -36,6 +36,7 @@ No modules.
 |------|------|
 | [google_bigquery_dataset.dataset](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_dataset) | resource |
 | [google_bigquery_table.table](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table) | resource |
+| [google_bigquery_table.view](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table) | resource |
 
 ## Inputs
 
@@ -55,6 +56,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.0` (2025-05-27)
+
+- :twisted_rightwards_arrows:**[PR #18](https://github.com/tomaszkubat/terraform/pull/18)** - added new bq-dataset feature - view
+- feature view added
+- updated docs
 
 ## `v1.1.1` (2025-05-07)
 
