@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.2.0"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.2.1"
 
   # See inputs below for additional required parameters
 }
@@ -56,6 +56,13 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.1` (2025-05-28)
+
+- :twisted_rightwards_arrows:**[PR #19](https://github.com/tomaszkubat/terraform/pull/19)** - View
+- added tf dependency
+- fixes
+- terraform fmt
 
 ## `v1.2.0` (2025-05-27)
 
