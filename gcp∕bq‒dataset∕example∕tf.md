@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset_example_tf" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/example/tf/v1.0.0"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/example/tf/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -27,7 +27,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_bq_dataset_example_usage"></a> [bq\_dataset\_example\_usage](#module\_bq\_dataset\_example\_usage) | github.com/tomaszkubat/terraform/gcp/bq-dataset | n/a |
+| <a name="module_bq_dataset_example_usage"></a> [bq\_dataset\_example\_usage](#module\_bq\_dataset\_example\_usage) | ./../../ | n/a |
 
 ## Resources
 
@@ -44,6 +44,14 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-05-30)
+
+- :twisted_rightwards_arrows:**[PR #20](https://github.com/tomaszkubat/terraform/pull/20)** - Materialized view
+- added local path in example
+- feature added materialized view
+- fixed example
+- terraform format
 
 ## `v1.0.0` (2025-05-28)
 

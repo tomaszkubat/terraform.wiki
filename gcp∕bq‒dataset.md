@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.2.1"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.3.0"
 
   # See inputs below for additional required parameters
 }
@@ -37,6 +37,7 @@ No modules.
 | [google_bigquery_dataset.dataset](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_dataset) | resource |
 | [google_bigquery_table.table](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table) | resource |
 | [google_bigquery_table.view](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table) | resource |
+| [google_bigquery_table.view_materialized](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/bigquery_table) | resource |
 
 ## Inputs
 
@@ -52,10 +53,19 @@ No modules.
 | Name | Description |
 |------|-------------|
 | <a name="output_dataset_id"></a> [dataset\_id](#output\_dataset\_id) | n/a |
+| <a name="output_name"></a> [name](#output\_name) | n/a |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.3.0` (2025-05-30)
+
+- :twisted_rightwards_arrows:**[PR #20](https://github.com/tomaszkubat/terraform/pull/20)** - Materialized view
+- initialized tf file for external table
+- enabled template file for view sql
+- feature added materialized view
+- terraform format
 
 ## `v1.2.1` (2025-05-28)
 
@@ -82,6 +92,11 @@ No modules.
 ## `v1.0.1` (2025-02-12)
 
 - [PR #9](https://github.com/tomaszkubat/terraform/pull/9) - fix
+
+## `v1.0.0` (2025-05-28)
+
+- :twisted_rightwards_arrows:**[PR #19](https://github.com/tomaszkubat/terraform/pull/19)** - View
+- fixes
 
 ## `v1.0.0` (2025-02-12)
 
