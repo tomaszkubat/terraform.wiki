@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "gcp_bq_dataset" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.3.0"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=gcp/bq-dataset/v1.3.1"
 
   # See inputs below for additional required parameters
 }
@@ -53,11 +53,15 @@ No modules.
 | Name | Description |
 |------|-------------|
 | <a name="output_dataset_id"></a> [dataset\_id](#output\_dataset\_id) | n/a |
-| <a name="output_name"></a> [name](#output\_name) | n/a |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.3.1` (2025-06-03)
+
+- :twisted_rightwards_arrows:**[PR #21](https://github.com/tomaszkubat/terraform/pull/21)** - Pre commit fix
+- fixed pre-commit
 
 ## `v1.3.0` (2025-05-30)
 
@@ -84,6 +88,14 @@ No modules.
 
 - :twisted_rightwards_arrows:**[PR #11](https://github.com/tomaszkubat/terraform/pull/11)** - created global locals
 - format
+
+## `v1.1.0` (2025-05-30)
+
+- :twisted_rightwards_arrows:**[PR #20](https://github.com/tomaszkubat/terraform/pull/20)** - Materialized view
+- added local path in example
+- feature added materialized view
+- fixed example
+- terraform format
 
 ## `v1.1.0` (2025-02-12)
 

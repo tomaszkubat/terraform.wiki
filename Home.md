@@ -7,10 +7,10 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [gcp/bq-dataset](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset) | v1.3.0 |
-| [gcp/bq-dataset/example/tf](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset∕example∕tf) | v1.1.0 |
+| [gcp/bq-dataset](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset) | v1.3.1 |
+| [gcp/bq-dataset/example/tf](/tomaszkubat/terraform/wiki/gcp∕bq‒dataset∕example∕tf) | v1.1.1 |
 | [gcp/ps-write-subscription](/tomaszkubat/terraform/wiki/gcp∕ps‒write‒subscription) | v1.0.1 |
-| [null/test](/tomaszkubat/terraform/wiki/null∕test) | v1.0.0 |
+| [null/test](/tomaszkubat/terraform/wiki/null∕test) | v1.0.1 |
 
 ## How to Use
 

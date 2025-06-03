@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "null_test" {
-  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=null/test/v1.0.0"
+  source = "git::ssh://git@github.com/tomaszkubat/terraform.git?ref=null/test/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -23,7 +23,7 @@ module "null_test" {
 
 | Name | Version |
 |------|---------|
-| <a name="provider_random"></a> [random](#provider\_random) | n/a |
+| <a name="provider_random"></a> [random](#provider\_random) | 3.7.2 |
 
 ## Modules
 
@@ -50,6 +50,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-06-03)
+
+- :twisted_rightwards_arrows:**[PR #21](https://github.com/tomaszkubat/terraform/pull/21)** - Pre commit fix
+- fixed pre-commit
 
 ## `v1.0.0` (2025-02-12)
 
